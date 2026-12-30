@@ -1,183 +1,56 @@
-# Dog Tricks
+# A little guide to Disco
 
-## Basic Positions
+<div class="disco-intro" markdown>
 
-### Sit
+Australian Shepherd · Sitter’s companion
 
-Description: The dog sits down and remains in this position
-Hand Signal: Index finger pointing upward
+## His routine. His signals. His little quirks.
 
-### Down
+Thank you for looking after Disco while I’m away. This is the place to find his everyday routine, understand what he’s telling you, and learn the cues we use together.
 
-Description: The dog lies down completely, hip falls to one side
-Hand Signal: Flat Hand faces the ground
+</div>
 
-### Up
+[Open the quick reference](quick-reference.md){ .md-button .md-button--primary }
+[Help & emergencies](help.md){ .md-button }
 
-Description: The dog stands on all four paws
-Hand Signal: Palm faces upward, hand lifts up
+## Find what you need
 
-### Come
+<div class="grid cards" markdown>
 
-Description: The dog comes to you
-Hand Signal: Hand moves towards the body
+- **Meet your holiday companion**
 
-### Stay
+    His personality, favourite things, and what helps him feel at home.
 
-Description: The dog remains in place
-Hand Signal: Hand held up, palm facing towards the dog
+    [Meet Disco](about.md)
 
-### Drop it
+- **Make everyday life feel familiar**
 
-Description: The dog releases what he has in his mouth
-Hand Signal: Hand moves from left to right in front of the body
+    Meals, walks, quiet time, and the rhythm of his day.
 
-### Stop
+    [A day with Disco](daily-routine.md) · [Food & treats](food.md)
 
-Description: The dog stops his current movement
-Hand Signal: Hand held up, palm facing towards the dog
+- **Understand his little quirks**
 
----
+    Body language, tricky situations, and how we handle them.
 
-## Tricks for leash training
+    [Behaviour & challenges](behaviour.md)
 
-### Look
+- **Speak his language**
 
-Description: The dog looks into your eyes
-Hand Signal: Index and middle finger point to eyes
+    Everyday commands, walking cues, and hand signals.
 
-### Left
+    [Everyday commands](commands/index.md) · [Tricks & games](tricks/index.md)
 
-Description: The dog comes to your left side
-Hand Signal: Body tilts to the left
+- **Keep the practical things close**
 
-### Right
+    Grooming, tick checks, health notes, and where to find help.
 
-Description: The dog comes to your right side
-Hand Signal: Body tilts to the right
+    [Health & grooming](health.md) · [Help & emergencies](help.md)
 
-### Close
+- **Ready for the handover**
 
-Description: The dog sits close next to the right or left leg
-Hand Signal: Hand moves from the front to the side of the body (a turn at the back)
+    What to go through together before the holiday begins.
 
-### Pace
+    [Holiday checklist](handover.md)
 
-Description: The dog walks beside you
-Hand Signal: Index and middle finger move towards each other
-
-### Back
-
-Description: The dog goes behind you and sits down
-Hand Signal: Hand moves behind the body
-
-### Front
-
-Description: The dog comes in front of you and sits down
-Hand Signal: Hand moves in front of the body
-
----
-
-## Calming Positions
-
-### Chill
-
-Description: The dog places his head on the ground
-Hand Signal: Extending the thumb and smallest finger while holding the three 
-middle fingers curled
-
-### Chin
-
-Description: The dog places his head on your palm and maintains contact
-Hand Signal: Palm faces upward, fingers of other hand tap the wrist
-Alternative: L shape with thumb and index finger
-
-### Nose
-
-Description: The dog places his nose on your hand and maintains contact
-Hand Signal: Thumb and index create a circle
-
-### Balance
-
-Description: The dog sits and balances on his bottom and hind legs, front paws 
-lifted
-Hand Signal: n/a
-
----
-
-## Advanced Positions
-
-### Turn
-
-Description: The dog turns to the right or left
-Hand Signal: Hand moves in a circular motion, Fingers pointing towards the 
-ground (right hand for right, left hand for left)
-
-### Around
-
-Description: The dog circles around an object
-Hand Signal: Arm faces towards the object (right arm for right, left arm for 
-left)
-
-### Parking
-
-Description: The dog comes between your legs
-Hand Signal: Legs form a triangle, hand behind the body
-
-### Donut
-
-Description: The dog spins in a circle around one leg
-Hand Signal: Hand moves in a circle around one leg
-
-### Figur 8
-
-Description: The dog weaves through your legs in a figure 8 pattern
-Hand Signal: Figure 8 motion through your legs, guide the dog with hands
-
-### Slalom
-
-Description: The dog weaves through the legs as you walk
-Hand Signal: Dog sits on the right side, start walking with the left leg tilting 
-the body to the left
-
-### Peng (Play Dead)
-
-Description: The dog plays dead
-Hand Signal: Pistol gesture with hand, tilting to the side
-
-### Roll
-
-Description: The dog rolls on the ground from one side to the other
-Hand Signal: Finger moving in a circular motion facing the dog
-
-### Turtle
-
-Description: Dog lies on his back with legs in the air, like a turtle on its back
-Hand Signal: Flat Hand flips over
-
-### Bark
-
-Description: The dog barks on command
-Hand Signal: Fingers form a wolf and pretend to bark
-
----
-
-## Object Tricks
-
-### Kick
-
-Description: The dog nudges a ball with his nose
-
-### Fetch
-
-Description: The dog retrieves an object and brings it to you
-
-### Catch
-
-Description: The dog catches a thrown object in the air
-
-### Jump
-
-Description: The dog jumps over an obstacle
-Hand Signal: Hand jumps over an object
-
+</div>

@@ -1,0 +1,9 @@
+.DS_Store
+venv/
+.venv/
+site/
+.cache/
+__pycache__/
+*.py[cod]
+# Optional local handover notes; keep personal details out of the public site.
+private/

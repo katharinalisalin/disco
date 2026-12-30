@@ -1,4 +1,4 @@
-site_name: Hundeerziehung
+site_name: Disco
 theme:
   name: material
   features:
@@ -51,4 +51,11 @@ markdown_extensions:
 # Page tree
 nav:
   - Disco: index.md
+  - Tricks:
+    - Basic: docs/tricks/index.md
+    - Leash training: docs/tricks/leash.md
+    - Advanced: docs/tricks/advanced.md
+    - Objects: docs/tricks/objects.md
+    - Calming Positions: docs/tricks/calming.md
+    - Agility: docs/tricks/agility.md
 

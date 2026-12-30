@@ -1,0 +1,79 @@
+[project]
+site_name = "Disco · The care guide"
+site_description = "A little guide to looking after Disco, our Australian Shepherd."
+# Based on the existing Git remote. Update this if the repository is renamed.
+site_url = "https://katharinalisalin.github.io/erziehung/"
+extra_css = ["stylesheets/disco.css"]
+nav = [
+  { "Start here" = [
+    { "Welcome" = "index.md" },
+    { "Meet Disco" = "about.md" },
+    { "Quick reference" = "quick-reference.md" },
+  ] },
+  { "Daily care" = [
+    { "A day with Disco" = "daily-routine.md" },
+    { "Food & treats" = "food.md" },
+    { "Walks & adventures" = "walks.md" },
+    { "At home & alone time" = "home.md" },
+  ] },
+  { "Understanding Disco" = [
+    { "Behaviour, quirks & challenges" = "behaviour.md" },
+  ] },
+  { "Commands & tricks" = [
+    { "Everyday commands" = "commands/index.md" },
+    { "Walking cues" = "commands/walking.md" },
+    { "Tricks & games" = "tricks/index.md" },
+    { "Advanced tricks" = "tricks/advanced.md" },
+    { "Calm positions & greetings" = "tricks/calming.md" },
+    { "Object tricks" = "tricks/objects.md" },
+  ] },
+  { "Health & handover" = [
+    { "Health, grooming & ticks" = "health.md" },
+    { "Help & emergencies" = "help.md" },
+    { "Holiday handover" = "handover.md" },
+  ] },
+]
+
+[project.theme]
+language = "en"
+features = [
+  "navigation.sections",
+  "navigation.expand",
+  "navigation.path",
+  "navigation.footer",
+  "navigation.top",
+  "search.highlight",
+  "toc.follow",
+]
+
+[project.theme.icon]
+logo = "lucide/paw-print"
+
+[project.theme.font]
+text = "Inter"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "teal"
+accent = "deep orange"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "teal"
+accent = "orange"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.superfences = {}
+pymdownx.tasklist.custom_checkbox = true

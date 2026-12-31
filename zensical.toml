@@ -1,8 +1,7 @@
 [project]
 site_name = "Disco · The care guide"
 site_description = "A little guide to looking after Disco, our Australian Shepherd."
-# Based on the existing Git remote. Update this if the repository is renamed.
-site_url = "https://katharinalisalin.github.io/erziehung/"
+site_url = "https://katharinalisalin.github.io/disco-website/"
 extra_css = ["stylesheets/disco.css"]
 nav = [
   { "Start here" = [

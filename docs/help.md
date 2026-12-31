@@ -31,4 +31,3 @@ His veterinary documents, including his microchip details, are in the van’s gl
 He doesn’t have pet insurance.
 
 If he needs a vet, please pay upfront. I’ll transfer the money to you afterward.
-

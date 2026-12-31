@@ -1,7 +1,7 @@
 [project]
 site_name = "Disco · The care guide"
 site_description = "A little guide to looking after Disco, our Australian Shepherd."
-site_url = "https://katharinalisalin.github.io/disco-website/"
+site_url = "https://katharinalisalin.github.io/disco/"
 extra_css = ["stylesheets/disco.css"]
 nav = [
   { "Start here" = [
